@@ -12,11 +12,13 @@ physics test questions.
 
 ## Reproduce every number with one command
 ```bash
+pip install -r requirements.txt
 python verify.py
 ```
 Recomputes Token F1 + BERTScore for all six models and the dataset statistics, and
 checks they match `results.yml` / `stats.yml`. Prints `ALL CHECKS PASS ✅`.
-(Needs: `pip install bert-score pyyaml transformers torch`.)
+The versions in `requirements.txt` are pinned because BERTScore shifts between
+library versions.
 
 ## Results (held-out test set, n = 275)
 | Model | Token F1 raw→ft | BERTScore raw→ft | Accuracy raw→ft (LLM-judge) |

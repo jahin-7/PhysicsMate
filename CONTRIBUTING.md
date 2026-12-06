@@ -12,7 +12,7 @@ Thanks for taking the time to help. Bug reports, fixes, docs and ideas are all w
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install pyyaml bert-score transformers   # verify.py + evaluate.py
+pip install -r requirements.txt   # pinned; verify.py + evaluate.py
 ```
 
 `grade.py` (LLM-as-a-judge) also needs `openai` or `google-generativeai` and your own API key in the environment. Never commit keys.
