@@ -1,0 +1,10 @@
+# What verify.py / evaluate.py need. These exact versions reproduce every
+# number in results.yml and stats.yml (checked on Python 3.12, Dec 2026).
+# BERTScore is version-sensitive, so keep them pinned.
+pyyaml==6.0.4
+bert-score==0.3.13
+transformers==5.26.0
+torch==2.15.0
+
+# grade.py (LLM-as-a-judge) also needs one of these plus your own API key:
+#   pip install openai            # or: pip install google-generativeai
